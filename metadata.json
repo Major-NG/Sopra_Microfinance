@@ -1,0 +1,6 @@
+{
+  "name": "SOPRA",
+  "description": "Plateforme web de microfinance à court terme à Yaoundé — Bâtissez votre allure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
